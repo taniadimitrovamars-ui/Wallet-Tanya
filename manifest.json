@@ -1,1 +1,32 @@
 
+{
+  "id": "./",
+  "name": "Wallet-Таня – карти за лоялност",
+  "short_name": "Wallet Таня",
+  "description": "Личен дигитален портфейл за карти за лоялност, отстъпки и баркодове.",
+  "lang": "bg",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#f8dce8",
+  "background_color": "#fff7fa",
+  "icons": [
+    {
+      "src": "./icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
